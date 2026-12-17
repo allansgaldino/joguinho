@@ -1,6 +1,6 @@
 # joguinho
 
-Um jogo personalizado para divertir a ajudar no desenvolvimento das habilidades cognitivas e comunicativas de uma criança de 12 anos com autismo nível 3, TDAH e não verbal.
+Um jogo personalizado criado com Claude para divertir a ajudar no desenvolvimento das habilidades cognitivas e comunicativas de uma criança de 12 anos com autismo nível 3, TDAH e não verbal.
 
 Como o jogo foi pensado
 
